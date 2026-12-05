@@ -11,12 +11,12 @@
   <path d="M 68.5 120 A 49.5 49.5 0 0 1 118 70.5" fill="none" stroke="#7b5aa3" stroke-width="9" stroke-linecap="round"/>
   <g transform="translate(248, 34)">
     <rect width="11" height="11" rx="2.5" fill="#00f7ff"/>
-    <text x="20" y="10" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">HTML</text>
+    <text x="20" y="10" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">JavaScript</text>
     <text x="20" y="26" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10.5">4 repos · 29%</text>
   </g>
   <g transform="translate(248, 67)">
     <rect width="11" height="11" rx="2.5" fill="#f2b134"/>
-    <text x="20" y="10" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">JavaScript</text>
+    <text x="20" y="10" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">HTML</text>
     <text x="20" y="26" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10.5">4 repos · 29%</text>
   </g>
   <g transform="translate(248, 100)">
